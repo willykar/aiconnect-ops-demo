@@ -1,0 +1,275 @@
+:root {
+  color-scheme: light;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.ops-shell {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.ops-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ops-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d4ed8;
+  background: #dbeafe;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.ops-header h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.ops-subtitle {
+  margin: 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.ops-mode-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+
+.ops-mode-label {
+  font-size: 13px;
+  color: #4b5563;
+  margin-right: 4px;
+}
+
+.ops-mode-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  cursor: pointer;
+  color: #374151;
+}
+
+.ops-mode-btn.active {
+  background: #111827;
+  color: #ffffff;
+}
+
+.ops-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 920px) {
+  .ops-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ops-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.ops-section-head h2,
+.ops-audit h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.ops-refresh-btn,
+.ops-meter-btn {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ops-meter-btn:hover,
+.ops-refresh-btn:hover {
+  background: #f3f4f6;
+}
+
+.ops-tenant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ops-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.ops-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.ops-card-top h3 {
+  margin: 0 0 2px;
+  font-size: 15px;
+}
+
+.ops-tenant-id {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.ops-tier {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.ops-tier-starter {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.ops-tier-growth {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.ops-tier-enterprise {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.ops-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.ops-label {
+  display: block;
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 2px;
+}
+
+.ops-muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.ops-warn {
+  color: #b91c1c;
+}
+
+.ops-progress {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.ops-progress-fill {
+  height: 100%;
+  background: #2563eb;
+}
+
+.ops-progress-fill.danger {
+  background: #dc2626;
+}
+
+.ops-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ops-meter-status {
+  font-size: 12px;
+  color: #374151;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.ops-audit {
+  margin-top: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.ops-audit ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ops-chat-column {
+  position: sticky;
+  top: 24px;
+}
+
+.ops-approval-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.ops-approval-danger {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
